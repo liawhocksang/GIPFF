@@ -8,7 +8,7 @@ The activities are designed around topics discussed in standard reference textbo
 
 ## 🚀 Access the Framework Resources
 
-To begin investigating, use the two primary public resources below. Both are completely free of charge for educational use.
+To begin investigating, use the resource below.
 
 *   **🎛️ GIPFF GeoGebra Classroom:** [Click here to launch the interactive simulations](https://www.geogebra.org/classroom/ektpfmjk). You can freely manipulate variables, explore different physical situations, and test predictions in real time. No user account is required to join.
 
