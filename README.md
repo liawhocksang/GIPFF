@@ -31,6 +31,6 @@ There is no single prescribed way to move through an applet. You are encouraged 
 ---
 ### Volume 2: Electricity and Magnetism
 *   [GeoGebra Applets](https://www.geogebra.org/classroom/c9yfnn6u)
-### Volume 3: Periodic Motion, Waves, and Geometric Optics
+### Volume 3: Periodic Motion, Waves, Thermodynamics, and Geometric Optics
 *   [GeoGebra Applets](https://www.geogebra.org/classroom/jykpmvrx)
 ---
