@@ -34,3 +34,20 @@ There is no single prescribed way to move through an applet. You are encouraged 
 ### Volume 3: Periodic Motion, Waves, Thermodynamics, and Geometric Optics
 *   [GeoGebra Applets](https://www.geogebra.org/classroom/jykpmvrx)
 ---
+
+
+
+## Licensing & Attribution
+
+### Original Content
+© 2026 Liaw Hock Sang. All original text, instructional guides, and framework materials in the **GeoGebra Interactive Physics Fundamentals Framework (GIPFF)** are licensed under the [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License (CC BY-NC-SA 4.0)](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+
+- **You are free to:** Share, copy, adapt, and use these materials for non-commercial educational and classroom purposes, provided appropriate credit is given and derivative works are shared under the same license.
+- **You may not:** Use these materials for commercial purposes, sell them, or place them behind a paywall.
+
+### Platform Attribution
+Linked interactive activities are hosted on [GeoGebra Classroom](https://www.geogebra.org/classroom) and powered by [GeoGebra](https://www.geogebra.org/), used for non-commercial educational purposes under the [GeoGebra Non-Commercial License](https://www.geogebra.org/license). GeoGebra is a registered trademark of GeoGebra GmbH.
+
+## How to Cite
+If you use GIPFF in your teaching or academic work, please cite it as:
+> Liaw Hock Sang (2026). *GeoGebra Interactive Physics Fundamentals Framework (GIPFF)*. GitHub. https://github.com/liawhocksang/GIPFF
