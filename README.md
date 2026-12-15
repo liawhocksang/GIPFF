@@ -1,7 +1,7 @@
 # GeoGebra Interactive Physics Fundamentals Framework (GIPFF)
 ### Volume 1: Mechanics
 
-Welcome to the official public access hub for GIPFF Volume 1. This framework features interactive simulations paired with a structured companion guide to support conceptual understanding, visualization, and inquiry-based learning in fundamental physics.
+Welcome to the official public access hub for GIPFF. This framework features interactive simulations to support conceptual understanding, visualization, and inquiry-based learning in fundamental physics.
 
 The activities are designed around topics discussed in standard reference textbooks, including *Physics for Scientists and Engineers* (Serway & Jewett; Giancoli), *University Physics* (Young, Freedman, & Ford), and *Fundamentals of Physics* (Halliday, Resnick, & Walker).
 
@@ -10,14 +10,14 @@ The activities are designed around topics discussed in standard reference textbo
 
 To begin investigating, use the resource below.
 
-*   **🎛️ GIPFF GeoGebra Classroom:** [Click here to launch the interactive simulations](https://www.geogebra.org/classroom/ektpfmjk). You can freely manipulate variables, explore different physical situations, and test predictions in real time. No user account is required to join.
+*   **🎛️ GIPFF GeoGebra Classroom:** [Volume 1: Mechanics](https://www.geogebra.org/classroom/ektpfmjk). You can freely manipulate variables, explore different physical situations, and test predictions in real time. No user account is required to join.
 
 
 ---
 
 ## 📋 Framework Structure
 
-Every single activity in the framework is built around a consistent four-part pedagogical design:
+Every single activity in the framework (Volume 1) is built around a consistent four-part pedagogical design:
 1. **Learning Focus:** Identifies the main mechanics concepts and physical relationships to investigate.
 2. **Interactive Applet:** A digital space to explore the simulation by changing variables and observing immediate results.
 3. **Key Observations:** Highlights important physical relationships and vector dynamics revealed by the applet.
@@ -26,7 +26,7 @@ Every single activity in the framework is built around a consistent four-part pe
    
 ## 💡 How to Explore
 
-There is no single prescribed way to move through an applet. You are encouraged to open the **GeoGebra Classroom**. Investigate freely, test your own predictions, compare different physical scenarios, and construct your own intuitive understanding of mechanics through observation and interaction.
+There is no single prescribed way to move through an applet. You are encouraged to open the GeoGebra Classroom. Investigate freely, test your own predictions, compare different physical scenarios, and construct your own intuitive understanding of mechanics through observation and interaction.
 
 ---
 ### Volume 2: Electricity and Magnetism
